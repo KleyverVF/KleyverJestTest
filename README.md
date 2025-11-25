@@ -30,21 +30,48 @@ kleyverJest/
 │
 ├── funcoes/
 │   ├── contaInteiros.js
+
+
 │   ├── somaTotal.js
+
+
 │   ├── ordenarRapido.js
+
+
 │   ├── verificaPrimo.js
+
+
 │   ├── calcularMDC.js
+
+
 │   └── geraFibonacci.js
 │
+
 ├── tests/
+
+
 │   ├── contaInteiros.test.js
+
+
 │   ├── somaTotal.test.js
+
+
 │   ├── ordenarRapido.test.js
+
+
 │   ├── verificaPrimo.test.js
+
+
 │   ├── calcularMDC.test.js
+
+
 │   └── geraFibonacci.test.js
+
+
 │
 ├── package.json
+
+
 └── README.md
 
 Como Executar o Projeto
